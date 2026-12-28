@@ -5,6 +5,7 @@ V {}
 S {}
 F {}
 E {}
+T {Set Width of nfet n-channel to be 20um} 454.251949294196 -352.2366399675359 0 0 0.4 0.4 {}
 N 80 -200 220 -200 {lab=Vgate}
 N 260 -170 260 -130 {lab=GND}
 N 260 -330 260 -230 {lab=Vdrain}
@@ -40,7 +41,7 @@ value=330
 footprint=1206
 device=resistor
 m=1}
-C {vsource.sym} 400 -430 0 0 {name=V2 value=10 savecurrent=false}
+C {vsource.sym} 400 -430 0 0 {name=V2 value=1.8 savecurrent=false}
 C {capa.sym} 530 -220 0 0 {name=C1
 m=1
 value=47u
@@ -52,7 +53,7 @@ footprint=1206
 device=resistor
 m=1}
 C {gnd.sym} 260 -130 0 0 {name=l1 lab=GND}
-C {vsource.sym} 80 -130 0 0 {name=V1 value= " SIN (2.8 0.1 1k) AC 1" savecurrent=false}
+C {vsource.sym} 80 -130 0 0 {name=V1 value= " SIN (1 0.02 1k) AC 1" savecurrent=false}
 C {gnd.sym} 80 -70 0 0 {name=l2 lab=GND}
 C {lab_pin.sym} 620 -160 2 0 {name=p1 sig_type=std_logic lab=Vout}
 C {gnd.sym} 530 -30 0 0 {name=l3 lab=GND}
