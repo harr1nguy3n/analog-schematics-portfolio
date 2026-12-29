@@ -5,6 +5,7 @@ V {}
 S {}
 F {}
 E {}
+T { - Nothing went wrong with this! Yay! My first schematic to run smoothly! :)} -800 -370 0 0 0.4 0.4 {}
 N -180 -270 -120 -270 {lab=Vout}
 C {inv.sym} -280 -270 0 0 {name=x1}
 C {vsource.sym} -580 -190 0 0 {name=V1 value=1.8 savecurrent=false}
@@ -18,7 +19,6 @@ C {lab_pin.sym} -530 -220 1 0 {name=p2 sig_type=std_logic lab=A}
 C {lab_pin.sym} -380 -290 0 0 {name=p3 sig_type=std_logic lab=Vdd}
 C {lab_pin.sym} -380 -270 0 0 {name=p4 sig_type=std_logic lab=A}
 C {lab_pin.sym} -120 -270 2 0 {name=p5 sig_type=std_logic lab=Vout}
-C {/usr/local/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/corner.sym} -180 -190 0 0 {name=CORNER only_toplevel=false corner=tt}
 C {code.sym} -340 -180 0 0 {name=s1 only_toplevel=false value="
 
 .lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt

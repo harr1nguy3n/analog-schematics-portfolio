@@ -5,7 +5,10 @@ V {}
 S {}
 F {}
 E {}
-T {Set Width of nfet n-channel to be 20um} 454.251949294196 -352.2366399675359 0 0 0.4 0.4 {}
+T { - Set Width of nfet n-channel to be 20um to make visible gain. => High R_gate
+	+ Need to split to multiple fingers to optimize. Chose nf = 10 but simulations not running => Chose nf = 5 and fixed!
+		+ Choosing nf = 10 failed running simulation might be caused by (According to Gemini 4 Neon): DC Convergence (limit of Newton-Raphson algorithm), limit of BSIM.
+} 14.25194929419598 -622.2366399675359 0 0 0.4 0.4 {}
 N 80 -200 220 -200 {lab=Vgate}
 N 260 -170 260 -130 {lab=GND}
 N 260 -330 260 -230 {lab=Vdrain}
@@ -25,7 +28,7 @@ C {/usr/local/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/nfet3_01v8.sym} 24
 W=20
 L=0.15
 body=GND
-nf=1
+nf=5
 mult=1
 ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
 pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
