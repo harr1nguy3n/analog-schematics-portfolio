@@ -43,7 +43,7 @@ C {code.sym} 760 -140 0 0 {name=s1 only_toplevel=false value="
 	print all
 
 	dc V4 0 1.8 0.02
-	plot -i(V1) -i(V2) -i(V3)
+	plot i(V1) i(V2) i(V3)
 
 	tran 10u 1m
 	plot i(V1) i(V2) i(V3)
