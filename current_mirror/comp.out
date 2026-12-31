@@ -1,0 +1,23 @@
+
+Subcircuit summary:
+Circuit 1: current_mirror_1x3              |Circuit 2: current_mirror                  
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: current_mirror_1x3              |Circuit 2: current_mirror                  
+-------------------------------------------|-------------------------------------------
+GND                                        |GND                                        
+I_in                                       |I_in                                       
+I_out3                                     |I_out3                                     
+I_out1                                     |I_out1                                     
+I_out2                                     |I_out2                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes current_mirror_1x3 and current_mirror are equivalent.
+Circuits match uniquely.
