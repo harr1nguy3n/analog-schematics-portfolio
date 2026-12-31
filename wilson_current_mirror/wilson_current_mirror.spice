@@ -1,0 +1,9 @@
+* SPICE3 file created from wilson_current_mirror.ext - technology: sky130A
+
+.subckt wilson_current_mirror GND I_in I_out
+X0 a_n120_390# I_in I_out GND sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.5 ps=3 ad=0.5 pd=3
+X1 GND a_n120_390# a_n120_390# GND sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.5 ps=3 ad=0.5 pd=3
+X2 a_n90_20# I_in I_in GND sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.5 ps=3 ad=0.5 pd=3
+X3 GND a_n120_390# a_n90_20# GND sky130_fd_pr__nfet_01v8 l=0.15 w=1 as=0.5 ps=3 ad=0.5 pd=3
+.ends
+
