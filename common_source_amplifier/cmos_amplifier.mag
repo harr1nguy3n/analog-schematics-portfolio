@@ -1,0 +1,110 @@
+magic
+tech sky130A
+timestamp 1798687455
+<< nwell >>
+rect -120 140 85 280
+<< nmos >>
+rect 0 0 15 100
+<< pmos >>
+rect 0 160 15 260
+<< ndiff >>
+rect -50 85 0 100
+rect -50 15 -35 85
+rect -15 15 0 85
+rect -50 0 0 15
+rect 15 85 65 100
+rect 15 15 30 85
+rect 50 15 65 85
+rect 15 0 65 15
+<< pdiff >>
+rect -50 245 0 260
+rect -50 175 -35 245
+rect -15 175 0 245
+rect -50 160 0 175
+rect 15 245 65 260
+rect 15 175 30 245
+rect 50 175 65 245
+rect 15 160 65 175
+<< ndiffc >>
+rect -35 15 -15 85
+rect 30 15 50 85
+<< pdiffc >>
+rect -35 175 -15 245
+rect 30 175 50 245
+<< psubdiff >>
+rect -100 85 -50 100
+rect -100 15 -85 85
+rect -65 15 -50 85
+rect -100 0 -50 15
+<< nsubdiff >>
+rect -100 245 -50 260
+rect -100 175 -85 245
+rect -65 175 -50 245
+rect -100 160 -50 175
+<< psubdiffcont >>
+rect -85 15 -65 85
+<< nsubdiffcont >>
+rect -85 175 -65 245
+<< poly >>
+rect -25 305 15 315
+rect -25 285 -15 305
+rect 5 285 15 305
+rect -25 275 15 285
+rect 0 260 15 275
+rect 0 100 15 160
+rect 0 -15 15 0
+<< polycont >>
+rect -15 285 5 305
+<< locali >>
+rect -120 305 15 315
+rect -120 295 -15 305
+rect -25 285 -15 295
+rect 5 285 15 305
+rect -25 275 15 285
+rect -95 245 -5 255
+rect -95 175 -85 245
+rect -65 175 -35 245
+rect -15 175 -5 245
+rect -95 165 -5 175
+rect 20 245 60 255
+rect 20 175 30 245
+rect 50 175 60 245
+rect 20 165 60 175
+rect 35 140 60 165
+rect 35 115 120 140
+rect 35 95 60 115
+rect -95 85 -5 95
+rect -95 15 -85 85
+rect -65 15 -35 85
+rect -15 15 -5 85
+rect -95 5 -5 15
+rect 20 85 60 95
+rect 20 15 30 85
+rect 50 15 60 85
+rect 20 5 60 15
+<< viali >>
+rect -85 175 -65 245
+rect -35 175 -15 245
+rect -85 15 -65 85
+rect -35 15 -15 85
+<< metal1 >>
+rect -120 245 85 255
+rect -120 175 -85 245
+rect -65 175 -35 245
+rect -15 175 85 245
+rect -120 165 85 175
+rect -120 85 85 95
+rect -120 15 -85 85
+rect -65 15 -35 85
+rect -15 15 85 85
+rect -120 5 85 15
+<< labels >>
+rlabel metal1 -120 210 -120 210 7 Vdd
+port 1 w
+rlabel metal1 -120 50 -120 50 7 GND
+port 2 w
+rlabel locali -120 305 -120 305 7 Vgate
+port 3 w
+rlabel locali 120 130 120 130 3 Vout
+port 4 e
+<< end >>
